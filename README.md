@@ -20,6 +20,6 @@ This project focuses on nighttime pedestrian detection by fusing infrared vision
 
 ## Installation
 ```bash
-git clone 
-cd 
+git clone https://github.com/S-Muaz/Nighttime-Pedestrian-Detection.git
+cd Nighttime-Pedestrian-Detection
 pip install -r requirements.txt
